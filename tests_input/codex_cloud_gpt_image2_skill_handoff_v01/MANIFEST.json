@@ -1,0 +1,172 @@
+{
+  "package": "codex_cloud_gpt_image2_skill_handoff_v01",
+  "created_utc": "2026-05-25T08:16:42Z",
+  "purpose": "Codex Cloud handoff package for installing GPT Image 2 prompt-and-workflow compiler skill.",
+  "files": [
+    {
+      "path": "CODEX_CLOUD_TASK_PROMPT.md",
+      "sha256": "615120da2139a58b504e1f0a0f32ae4a662708569075308648fa0c3aad940c6f",
+      "bytes": 3925
+    },
+    {
+      "path": "EXPECTED_OUTPUT_TREE.md",
+      "sha256": "b1bda175fabb962eff3975ab20f4acf49b0149d14d07bb634f96eb8d113dc2dd",
+      "bytes": 884
+    },
+    {
+      "path": "README_UPLOAD_GUIDE.md",
+      "sha256": "abecbdff5ef18afb69ef12e79578860bca0c7196b0694b64cc14f2d17c0bf621",
+      "bytes": 1405
+    },
+    {
+      "path": "VALIDATION_PLAN.md",
+      "sha256": "0966c8b39d623acc9b297f7d3412463817706235fa35a6a1120fdb9dc2801f5f",
+      "bytes": 1269
+    },
+    {
+      "path": "source_package/CODEX_HANDOFF.md",
+      "sha256": "50fe9ed07364e97fa08e72b8746487e7ab7cd141e119b53f69ad9e46942d1873",
+      "bytes": 7341
+    },
+    {
+      "path": "source_package/EVALUATION_TESTS.md",
+      "sha256": "edfdae878e5902189b2158a0fd0a666ec51907a207085f25f5497a8056af872e",
+      "bytes": 10566
+    },
+    {
+      "path": "source_package/INSTRUCTIONS.md",
+      "sha256": "1e473a665b9977cd5574076464a27123e25921bced57a4da7ccdaf75781a6ad3",
+      "bytes": 8448
+    },
+    {
+      "path": "source_package/INTENT_ROUTER.md",
+      "sha256": "a78777c86027bdda16ea93fa85599afc13059eb7df2379dfa1fc98df35407403",
+      "bytes": 7786
+    },
+    {
+      "path": "source_package/ITERATION_GUIDE.md",
+      "sha256": "8bb0c98ab6dfabd1c6acf48ef0ce2bf31d1cd7be33f44e63768693a82468603c",
+      "bytes": 4205
+    },
+    {
+      "path": "source_package/OPEN_QUESTIONS.md",
+      "sha256": "9360b7ec1cd0fb3cdadd443828290fe265e9594776998b8bc8984cf736edb1cc",
+      "bytes": 5761
+    },
+    {
+      "path": "source_package/PARAMETER_POLICY.md",
+      "sha256": "187a980f81339aca4e74f647eb6bfcae25df936bae4c96fa51e3db959e3119e3",
+      "bytes": 5109
+    },
+    {
+      "path": "source_package/PROMPT_COMPILER.md",
+      "sha256": "dd7256253e7590179b64addd3eb4456844c098b6a088d1f36553c6bc9ebb8aea",
+      "bytes": 4751
+    },
+    {
+      "path": "source_package/PROMPT_LIBRARY.md",
+      "sha256": "2c4388864f971f870a3718ab8fd50172ff57eb8b4783dad1831b01963f3631b2",
+      "bytes": 14404
+    },
+    {
+      "path": "source_package/QA_RUBRIC.md",
+      "sha256": "73d1d7eae9113c07b00f52fc78327e6a59f515ae09b70866a4e853a992dd20e6",
+      "bytes": 6127
+    },
+    {
+      "path": "source_package/README.md",
+      "sha256": "895f3f51aee03c8a56b97f27402c85d23af6488c0aee561a4f43bb223452b21c",
+      "bytes": 6075
+    },
+    {
+      "path": "source_package/REFERENCE_IMAGE_POLICY.md",
+      "sha256": "a38b4ec8b9ce538d17524aba8bf074c97fbfc67942004d9740ea44100c93e6c9",
+      "bytes": 4723
+    },
+    {
+      "path": "source_package/SAFETY_AND_IP_GUARDRAILS.md",
+      "sha256": "0bcb181d94a5d145663b73047f28922b06117d3593264848be8a243ad2d83585",
+      "bytes": 7863
+    },
+    {
+      "path": "source_package/WORKFLOW_SOP.md",
+      "sha256": "040d5f8a3564c28101d65dfb6bcda4c2222042bc3816816569e923546a01b5ce",
+      "bytes": 8001
+    },
+    {
+      "path": "target_skill/.agents/skills/gpt-image-2-image-generation/SKILL.md",
+      "sha256": "0e5fbc1509d0b502fccd340346b82168c065ea8cc3236b3d00fa761c4b9b21eb",
+      "bytes": 5743
+    },
+    {
+      "path": "target_skill/.agents/skills/gpt-image-2-image-generation/references/CODEX_HANDOFF.md",
+      "sha256": "50fe9ed07364e97fa08e72b8746487e7ab7cd141e119b53f69ad9e46942d1873",
+      "bytes": 7341
+    },
+    {
+      "path": "target_skill/.agents/skills/gpt-image-2-image-generation/references/EVALUATION_TESTS.md",
+      "sha256": "edfdae878e5902189b2158a0fd0a666ec51907a207085f25f5497a8056af872e",
+      "bytes": 10566
+    },
+    {
+      "path": "target_skill/.agents/skills/gpt-image-2-image-generation/references/INSTRUCTIONS.md",
+      "sha256": "1e473a665b9977cd5574076464a27123e25921bced57a4da7ccdaf75781a6ad3",
+      "bytes": 8448
+    },
+    {
+      "path": "target_skill/.agents/skills/gpt-image-2-image-generation/references/INTENT_ROUTER.md",
+      "sha256": "a78777c86027bdda16ea93fa85599afc13059eb7df2379dfa1fc98df35407403",
+      "bytes": 7786
+    },
+    {
+      "path": "target_skill/.agents/skills/gpt-image-2-image-generation/references/ITERATION_GUIDE.md",
+      "sha256": "8bb0c98ab6dfabd1c6acf48ef0ce2bf31d1cd7be33f44e63768693a82468603c",
+      "bytes": 4205
+    },
+    {
+      "path": "target_skill/.agents/skills/gpt-image-2-image-generation/references/OPEN_QUESTIONS.md",
+      "sha256": "9360b7ec1cd0fb3cdadd443828290fe265e9594776998b8bc8984cf736edb1cc",
+      "bytes": 5761
+    },
+    {
+      "path": "target_skill/.agents/skills/gpt-image-2-image-generation/references/PARAMETER_POLICY.md",
+      "sha256": "187a980f81339aca4e74f647eb6bfcae25df936bae4c96fa51e3db959e3119e3",
+      "bytes": 5109
+    },
+    {
+      "path": "target_skill/.agents/skills/gpt-image-2-image-generation/references/PROMPT_COMPILER.md",
+      "sha256": "dd7256253e7590179b64addd3eb4456844c098b6a088d1f36553c6bc9ebb8aea",
+      "bytes": 4751
+    },
+    {
+      "path": "target_skill/.agents/skills/gpt-image-2-image-generation/references/PROMPT_LIBRARY.md",
+      "sha256": "2c4388864f971f870a3718ab8fd50172ff57eb8b4783dad1831b01963f3631b2",
+      "bytes": 14404
+    },
+    {
+      "path": "target_skill/.agents/skills/gpt-image-2-image-generation/references/QA_RUBRIC.md",
+      "sha256": "73d1d7eae9113c07b00f52fc78327e6a59f515ae09b70866a4e853a992dd20e6",
+      "bytes": 6127
+    },
+    {
+      "path": "target_skill/.agents/skills/gpt-image-2-image-generation/references/README.md",
+      "sha256": "895f3f51aee03c8a56b97f27402c85d23af6488c0aee561a4f43bb223452b21c",
+      "bytes": 6075
+    },
+    {
+      "path": "target_skill/.agents/skills/gpt-image-2-image-generation/references/REFERENCE_IMAGE_POLICY.md",
+      "sha256": "a38b4ec8b9ce538d17524aba8bf074c97fbfc67942004d9740ea44100c93e6c9",
+      "bytes": 4723
+    },
+    {
+      "path": "target_skill/.agents/skills/gpt-image-2-image-generation/references/SAFETY_AND_IP_GUARDRAILS.md",
+      "sha256": "0bcb181d94a5d145663b73047f28922b06117d3593264848be8a243ad2d83585",
+      "bytes": 7863
+    },
+    {
+      "path": "target_skill/.agents/skills/gpt-image-2-image-generation/references/WORKFLOW_SOP.md",
+      "sha256": "040d5f8a3564c28101d65dfb6bcda4c2222042bc3816816569e923546a01b5ce",
+      "bytes": 8001
+    }
+  ]
+}
